@@ -1,0 +1,13 @@
+event_type,username,timestamp,ip_address,device,location,login_status,session_id,failed_attempts,files_accessed,bulk_downloads,restricted_resource_access,access_frequency,repeated_attempts,unusual_file_activity,post_login_action,resource_name
+login,janani,2026-11-30 09:00:00,10.30.1.15,Janani-Managed-Laptop,Chennai-HQ,success,JAN-BASE-01,0,,,,,,,,
+login,janani,2026-11-30 09:20:00,10.30.1.15,Janani-Managed-Laptop,Chennai-HQ,success,JAN-BASE-02,0,,,,,,,,
+login,janani,2026-11-30 09:42:00,198.51.100.91,Unrecognized-Android,Frankfurt-DE,success,JAN-ATTACK-77,0,,,,,,,,
+activity,janani,2026-11-30 09:07:00,,,,,JAN-BASE-01,,14,0,0,17,0,0,read,Team-Shared-Drive
+activity,janani,2026-11-30 09:27:00,,,,,JAN-BASE-02,,11,0,0,15,0,0,read,Project-Workspace
+activity,janani,2026-11-30 09:47:00,,,,,JAN-ATTACK-77,,685,430,2,520,36,1,bulk_download_and_restricted_access,Confidential-Finance-Vault
+login,carol,2026-11-30 10:05:00,10.30.2.22,Carol-Office-Desktop,Chennai-HQ,success,CAR-BASE-01,0,,,,,,,,
+login,carol,2026-11-30 10:25:00,10.30.2.22,Carol-Office-Desktop,Chennai-HQ,success,CAR-BASE-02,0,,,,,,,,
+login,carol,2026-11-30 10:48:00,203.0.113.67,Unknown-Linux-Device,Prague-CZ,success,CAR-ATTACK-88,0,,,,,,,,
+activity,carol,2026-11-30 10:12:00,,,,,CAR-BASE-01,,9,0,0,13,0,0,read,Department-Share
+activity,carol,2026-11-30 10:32:00,,,,,CAR-BASE-02,,16,0,0,19,0,0,read,Operations-Workspace
+activity,carol,2026-11-30 10:53:00,,,,,CAR-ATTACK-88,,740,515,3,610,44,1,bulk_download_and_restricted_access,Confidential-Research-Archive

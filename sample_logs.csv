@@ -1,0 +1,16 @@
+event_type,username,timestamp,ip_address,device,location,login_status,session_id,failed_attempts,files_accessed,bulk_downloads,restricted_resource_access,access_frequency,repeated_attempts,unusual_file_activity,resource_name
+login,sam,2026-11-30 09:00:00,10.20.1.15,CS-Managed-Laptop,Headquarters,success,SAM-BASE-01,0,,,,,,,,
+login,sam,2026-11-30 09:15:00,10.20.1.15,CS-Managed-Laptop,Headquarters,success,SAM-BASE-02,0,,,,,,,,
+login,alice,2026-11-30 09:05:00,10.20.2.21,ACME-Laptop,Headquarters,success,ALICE-1001,0,,,,,,,,
+activity,alice,2026-11-30 09:12:00,, , , ,ALICE-1001,,16,0,0,18,0,0,Standard-Shared-Drive
+login,bob,2026-11-30 10:20:00,10.20.3.18,ACME-Workstation,Headquarters,success,BOB-2001,0,,,,,,,,
+login,devon,2026-11-30 14:00:00,10.20.4.11,ACME-Desktop,Headquarters,failed,DEVON-4001,1,,,,,,,,
+login,devon,2026-11-30 14:02:00,10.20.4.11,ACME-Desktop,Headquarters,failed,DEVON-4001,1,,,,,,,,
+login,devon,2026-11-30 14:04:00,10.20.4.11,ACME-Desktop,Headquarters,failed,DEVON-4001,1,,,,,,,,
+login,devon,2026-11-30 14:08:00,10.20.4.11,ACME-Desktop,Headquarters,success,DEVON-4001,3,,,,,,,,
+login,sam,2026-11-30 09:35:00,198.51.100.77,Unknown-BYOD,Prague-CZ,success,SAM-ATTACK-77,0,,,,,,,,
+activity,sam,2026-11-30 09:38:00,,, , ,SAM-ATTACK-77,,620,420,0,450,5,0,Confidential-Finance-Archive
+activity,sam,2026-11-30 09:40:00,,,,,SAM-ATTACK-77,,0,0,0,512,35,1,Confidential-Document-Repository
+activity,sam,2026-11-30 09:42:00,,,,,SAM-ATTACK-77,,1,0,1,22,0,0,Restricted-VPN-Gateway
+login,mira,2026-11-30 09:20:00,10.20.5.22,CS-Managed-Laptop,Headquarters,success,MIRA-5001,0,,,,,,,,
+login,mira,2026-11-30 03:15:00,10.20.5.22,CS-Managed-Laptop,Headquarters,success,MIRA-5002,0,,,,,,,,

@@ -1,0 +1,14 @@
+username,timestamp,ip_address,device,location,login_status,session_id,failed_attempts
+alice,2026-11-30 09:05:00,10.10.1.12,ACME-Laptop,Headquarters,success,A1001,0
+alice,2026-11-30 09:35:00,10.10.1.12,ACME-Laptop,Headquarters,success,A1002,0
+bob,2026-11-30 10:20:00,10.10.2.14,ACME-Workstation,Headquarters,success,B2001,0
+bob,2026-11-30 23:48:00,10.10.2.14,ACME-Workstation,Headquarters,success,B2002,0
+carol,2026-11-30 11:15:00,10.10.3.18,ACME-Desktop,Headquarters,success,C3001,0
+carol,2026-11-30 12:05:00,203.0.113.42,Unknown-Android,Unknown Region,success,C3002,0
+david,2026-11-30 14:00:00,10.10.4.20,ACME-Laptop,Headquarters,failed,D4001,1
+david,2026-11-30 14:02:00,10.10.4.20,ACME-Laptop,Headquarters,failed,D4001,2
+david,2026-11-30 14:04:00,10.10.4.20,ACME-Laptop,Headquarters,failed,D4001,3
+david,2026-11-30 14:08:00,10.10.4.20,ACME-Laptop,Headquarters,success,D4001,3
+erin,2026-11-30 13:10:00,10.10.5.30,ACME-Desktop,Headquarters,success,E5001,0
+erin,2026-11-30 13:20:00,10.10.5.31,ACME-Desktop,Headquarters,success,E5002,0
+frank,2026-11-30 08:15:00,10.10.6.10,ACME-Laptop,Headquarters,success,F6001,0
